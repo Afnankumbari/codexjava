@@ -7,7 +7,7 @@ public class Driver2 {
 		
 		String s = "Kodewala";
 		
-	   String s = s.concat(" Accademy");
+	   s = s.concat(" Accademy");
 		
 		System.out.println(s);
 
